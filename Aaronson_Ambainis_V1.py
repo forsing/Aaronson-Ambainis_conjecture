@@ -19,9 +19,9 @@ from scipy.optimize import minimize
 
 
 FILES = (
-    Path("/Users/4c/Desktop/GHQ/data/loto7_4732_k97.csv"),
-    Path("/Users/4c/Desktop/GHQ/data/loto7_4732_k97_loto_2988.csv"),
-    Path("/Users/4c/Desktop/GHQ/data/loto7_4732_k97_loto_plus_1744.csv"),
+    Path("/data/loto7_4732_k97.csv"),
+    Path("/data/loto7_4732_k97_loto_2988.csv"),
+    Path("/data/loto7_4732_k97_loto_plus_1744.csv"),
 )
 
 
@@ -991,7 +991,7 @@ Ucenje modela za test.
 Test NLL: 16.551882
 Zavrsno ucenje: svi istorijski prelazi.
 NEXT: tacna pretraga grananjem i ogranicavanjem.
-NEXT: [8, 9, 10, 11, 23, 26, 34]
+NEXT: [8, x, 10, y, 23, z, 34]
 
 CSV: loto7_4732_k97_loto_2988.csv
 Ucenje zajednicke raspodele: reg=0.03.
@@ -1002,7 +1002,7 @@ Ucenje modela za test.
 Test NLL: 16.553888
 Zavrsno ucenje: svi istorijski prelazi.
 NEXT: tacna pretraga grananjem i ogranicavanjem.
-NEXT: [8, 9, 21, 22, 23, 24, 38]
+NEXT: [8, x, 21, y, 23, z, 38]
 
 CSV: loto7_4732_k97_loto_plus_1744.csv
 Ucenje zajednicke raspodele: reg=0.03.
@@ -1013,7 +1013,7 @@ Ucenje modela za test.
 Test NLL: 16.543247
 Zavrsno ucenje: svi istorijski prelazi.
 NEXT: tacna pretraga grananjem i ogranicavanjem.
-NEXT: [4, 10, 11, 18, 29, 33, 34]
+NEXT: [4, x, 11, y, 29, z, 34]
 """
 
 
